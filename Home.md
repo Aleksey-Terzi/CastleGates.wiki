@@ -111,6 +111,7 @@ BASTION_BRIDGE_UNDRAW permission by default is granted to MEMBERS.
 4. Start server again
 
 Plugin is creating four tables:
+
 1. cg_gear - storing list of gearblocks
 2. cg_link - storing list of links
 3. cg_reinforcement - storing reinforcements' info for drawn blocks
