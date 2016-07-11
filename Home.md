@@ -11,6 +11,7 @@ Supports Citadel and Bastion plugins.
 * [Interaction with Citadel plugin](#interaction-with-citadel-plugin)
 * [Interaction with Bastion plugin](#interaction-with-bastion-plugin)
 * [Commands](#commands)
+* [Installation](#installation)
 
 ## How to create basic bridge
 
