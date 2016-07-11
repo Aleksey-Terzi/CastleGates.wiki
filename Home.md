@@ -1,6 +1,17 @@
 Plugin allows to create retractable bridges and gates.  
 Supports Citadel and Bastion plugins.
 
+## Table of Contents
+* [How to create basic bridge](#how-to-create-basic-bridge)
+* [Behavior](#behavior)
+  * [Gearblock and link creation](#gearblock-and-link-creation)
+  * [Bridge/gates drawing and undrawing](#bridgegates-drawing-and-undrawing)
+  * [Transfer power between adjacent gearblocks](#transfer-power-between-adjacent-gearblocks)
+  * [What is happening if link is in drawn state and gearblock is broken](#what-is-happening-if-link-is-in-drawn-state-and-gearblock-is-broken)
+* [Interaction with Citadel plugin](#interaction-with-citadel-plugin)
+* [Interaction with Bastion plugin](#interaction-with-bastion-plugin)
+* [Commands](#commands)
+
 ## How to create basic bridge
 
 1. Put two opposite blocks
