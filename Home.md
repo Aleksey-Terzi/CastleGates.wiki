@@ -24,6 +24,10 @@ Supports Citadel and Bastion plugins.
 Now when you activate button - bridge will be drawn.
 Activate it one more time - bridge will be undrawn.
 
+Simple bridge: https://youtu.be/RCpiQysWPTU  
+Advanced bridge: https://youtu.be/HyUKJfbJeP4  
+Gates: https://youtu.be/-2Zu8b-rgPc  
+
 ## Behavior
 
 ### Gearblock and link creation
