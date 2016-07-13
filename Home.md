@@ -100,9 +100,9 @@ BASTION_BRIDGE_UNDRAW permission by default is granted to MEMBERS.
 
 |Command|Description|
 |---|-------|
-|/cg create|Left click with stick to the block - gold ingot will be consumed and block will be registered as gearblock|
-|/cg link|Left click with stick to the non-linked gearblock - will try to create link with the gearblock opposite to clicked block face. If left clicked linked gearblock - it will remove link|
-|/cg info|Left click with stick to the block - if this is gearblock then will be show info about it. With default setting in config player could left click gearblock without this command and stick to get info|
+|/cg create, /gear|Left click with stick to the block - gold ingot will be consumed and block will be registered as gearblock|
+|/cg link, /link|Left click with stick to the non-linked gearblock - will try to create link with the gearblock opposite to clicked block face. If left clicked linked gearblock - it will remove link|
+|/cg info|Left click to the block will show if this is gearblock or bridge block|
 
 ## Installation
 
