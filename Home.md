@@ -1,5 +1,5 @@
 Plugin allows to create retractable bridges and gates.  
-Supports Citadel and Bastion plugins.
+Supports Citadel, Bastion and JukeAlert plugins.
 
 ## Table of Contents
 * [How to create basic bridge](#how-to-create-basic-bridge)
@@ -27,6 +27,7 @@ Activate it one more time - bridge will be undrawn.
 Simple bridge: https://youtu.be/RCpiQysWPTU  
 Advanced bridge: https://youtu.be/HyUKJfbJeP4  
 Gates: https://youtu.be/-2Zu8b-rgPc  
+Trap: https://youtu.be/YnK38FEC9Io 
 
 ## Behavior
 
@@ -99,6 +100,16 @@ If Bastion plugin is installed then following rules are applied:
   - Has BASTION_BRIDGE_UNDRAW permission in bastion group if bridge's AIR blocks are located in bastioned area.
 
 BASTION_BRIDGE_UNDRAW permission by default is granted to MEMBERS.
+
+## Interaction with JukeAlert plugin
+
+If level triggering is enabled for JukeAlert (by command /jaToggleLevers 1) then such JukeAlert could allow for reinforced gearblock to be activated when following conditions are meet:
+
+1. JukeAlert is reinforced by the same group as gearblock
+
+2. JukeAlert is located in 7 block distance from gearblock (could be changed in Citadel's plugin)
+
+This allows to build traps for reinforced bridges, for example: https://youtu.be/YnK38FEC9Io
 
 ## Commands
 
