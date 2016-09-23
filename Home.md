@@ -10,6 +10,7 @@ Supports Citadel, Bastion and JukeAlert plugins.
   * [What is happening if link is in drawn state and gearblock is broken](#what-is-happening-if-link-is-in-drawn-state-and-gearblock-is-broken)
 * [Interaction with Citadel plugin](#interaction-with-citadel-plugin)
 * [Interaction with Bastion plugin](#interaction-with-bastion-plugin)
+* [Interaction with JukeAlert plugin](interaction-with-jukealert-plugin)
 * [Commands](#commands)
 * [Installation](#installation)
 
