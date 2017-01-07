@@ -135,7 +135,7 @@ New timer function allows to recharge trap without complicated redstone schema.
 |---|-------|
 |/cg create, /gear|Left click with stick to the block - gold ingot will be consumed and block will be registered as gearblock|
 |/cg link, /link|Left click with stick to the non-linked gearblock - will try to create link with the gearblock opposite to clicked block face. If left clicked linked gearblock - it will remove link|
-|/cg timer|Left click to the gearblock will set or remove timer.<br>It accepts **period in seconds** as first optional parameter and **operation** as second optional parameter<br>For example: /cg timer 5 DRAW.<br>By default **period in seconds** = 5 and **operation** = UNDRAW<br>**Operation** could have one of the following values:<br>- DRAW - bridge/gates will be drawn when timer activates. If it is already in drawn state - then operation ignored.<br>- UNDRAW - bridge/gates will be undrawn when timer activates.<br>- REVERT - bridge/gates state will be reverted when timer activates.|
+|/cg timer|Left click to the gearblock will set or remove timer.<br>It accepts **period in seconds** as first optional parameter and **operation** as second optional parameter<br>For example: /cg timer 5 DRAW.<br>By default **period in seconds** = 5 and **operation** = UNDRAW (default values could be changed in config)<br>**Operation** could have one of the following values:<br>- DRAW - bridge/gates will be drawn when timer activates. If it is already in drawn state - then operation ignored.<br>- UNDRAW - bridge/gates will be undrawn when timer activates.<br>- REVERT - bridge/gates state will be reverted when timer activates.|
 |/cg info|Left click to the block will show if this is gearblock or bridge block|
 
 ## Installation
