@@ -124,11 +124,11 @@ When construction consists of only two gearblocks and bridge blocks between them
 If Citadel plugin is installed then following rules are applied:
 
 1. Bridge/gates could be drawn only if any player within radius 7 blocks (could be changed in Citadel's plugin) from gearblock which was powered:
-  - Has DOORS permission on all gearblocks of the bridge
-  - Has DOORS permission on all bridge blocks (i.e. blocks between gearblocks)
+  - Has DOORS permission on all gearblocks of the bridge and ALL gearblocks reinforced by the same group
+  - Has DOORS permission on all bridge blocks (i.e. blocks between gearblocks) and ALL bridge blocks reinforced by the same group as gearblock
 
 2. Bridge/gates could be undrawn if any player within radius 7 blocks (could be changed in Citadel's plugin) from gearblock which was powered:
-  - Has DOORS access on all gearblocks of the bridge
+  - Has DOORS access on all gearblocks of the bridge and ALL gearblocks have the same group
 
 After bridge undrawn - all bridge blocks will have the same reinforcements as before drawing (i.e. reinforcement is not lost)
 
@@ -163,6 +163,7 @@ The same rule is working for bastions.
 |/cg link, /link|Left click with stick to the non-linked gearblock - will try to create link with the gearblock opposite to clicked block face. If left clicked linked gearblock - it will remove link|
 |/cg timer|Parameters: <strong>&#91;&#60;period in seconds&#62; &#91;draw &#124; undraw &#124; revert &#93;&#93; &#91;door&#93;</strong><br>Left click to the gearblock will set or remove timer.<br>For example: /cg timer 5 DRAW.<br>By default **period in seconds** = 5 and **operation** = UNDRAW (default values could be changed in config)<br>**Operation** could have one of the following values:<br>- DRAW - bridge/gates will be drawn when timer activates. If it is already in drawn state - then operation ignored.<br>- UNDRAW - bridge/gates will be undrawn when timer activates.<br>- REVERT - bridge/gates state will be reverted when timer activates.<br>When used **DOOR** mode then timer will be activated after gearblock unpowered.<br>When used command **/cg timer door** then will be used **period in seconds** = 1 and **operation** = UNDRAW|
 |/cg info|Left click to the block will show if this is gearblock or bridge block|
+|/cg reload|Reloads all gearblocks and links and restart helper threads. Could be used only from server's console|
 
 ## Installation
 
